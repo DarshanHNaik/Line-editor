@@ -16,4 +16,4 @@ Stores document lines in a 2D character array (`char doc[200][256]`) with `lineC
 Compile: `gcc -Wall -Wextra -o line_editor line_editor.c`
 Run: `./line_editor`
 
-See `HELP.md` for command examples and `paper-design.jpg` for the hand-written design.
+See `HELP.md` for command examples and `Line-editor01.jpeg` / `Line-editor02.jpeg` for the hand-written paper design.
